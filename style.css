@@ -12,6 +12,8 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
   line-height: 1.8;
   -webkit-font-smoothing: antialiased; /* 글자 가장자리를 부드럽게 */
+  word-break: keep-all;      /* 한글 단어가 중간에서 잘리지 않고 띄어쓰기 단위로 줄바꿈 */
+  overflow-wrap: break-word; /* 아주 긴 영어 단어나 주소는 화면 밖으로 넘치지 않게 줄바꿈 */
 }
 
 /* 내용 영역: 가운데 정렬, 위아래 여백을 넓게 */
