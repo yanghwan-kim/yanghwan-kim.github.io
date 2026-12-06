@@ -38,6 +38,13 @@ h2 {
   margin-bottom: 24px;
 }
 
+/* 1. 이름 영역: 왼쪽 위에서 은은하게 퍼지는 시안빛 그라데이션 */
+.hero {
+  background: radial-gradient(ellipse at top left, rgba(0, 229, 255, 0.12), transparent 65%);
+  padding: 56px 40px;  /* 그라데이션이 보이도록 안쪽 여백 */
+  border-radius: 24px; /* 모서리를 둥글게 */
+}
+
 /* 1. 이름: 48px, 글자 사이를 살짝 좁혀 단정하게 */
 .hero h1 {
   font-size: 48px;
@@ -116,6 +123,11 @@ a:hover {
 @media (max-width: 640px) {
   .container {
     padding: 72px 24px;
+  }
+
+  /* 히어로 안쪽 여백 줄이기 */
+  .hero {
+    padding: 40px 24px;
   }
 
   /* 카드를 세로로 한 줄씩 쌓기 */
